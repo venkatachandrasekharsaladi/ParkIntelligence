@@ -1,0 +1,58 @@
+[
+  {
+    "sourceelementkey":9461,
+    "observations":1458,
+    "MAE":1.1427901917,
+    "max_error":4.5480529629,
+    "status":"Needs attention"
+  },
+  {
+    "sourceelementkey":9462,
+    "observations":1458,
+    "MAE":0.8871661217,
+    "max_error":3.4899135996,
+    "status":"Good"
+  },
+  {
+    "sourceelementkey":24265,
+    "observations":1458,
+    "MAE":0.9072053277,
+    "max_error":4.001171342,
+    "status":"Good"
+  },
+  {
+    "sourceelementkey":24266,
+    "observations":1458,
+    "MAE":0.7733739649,
+    "max_error":5.2168379139,
+    "status":"Good"
+  },
+  {
+    "sourceelementkey":24405,
+    "observations":1458,
+    "MAE":1.1221994085,
+    "max_error":4.9971904564,
+    "status":"Needs attention"
+  },
+  {
+    "sourceelementkey":24406,
+    "observations":1458,
+    "MAE":1.0753703476,
+    "max_error":5.8287498021,
+    "status":"Needs attention"
+  },
+  {
+    "sourceelementkey":24409,
+    "observations":1458,
+    "MAE":1.7996640761,
+    "max_error":8.0525133478,
+    "status":"Needs attention"
+  },
+  {
+    "sourceelementkey":24410,
+    "observations":1458,
+    "MAE":0.915276681,
+    "max_error":4.9714641602,
+    "status":"Good"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "sourceelementkey":9461,
+    "blockface":"BROADWAY BETWEEN XW E OLIVE ST AND E HOWELL ST",
+    "side":"W",
+    "area":"Capitol Hill",
+    "capacity":12,
+    "records":5040,
+    "average_occupancy":4.1732142857,
+    "maximum_occupancy":10
+  },
+  {
+    "sourceelementkey":9462,
+    "blockface":"BROADWAY BETWEEN XW E OLIVE ST AND E HOWELL ST",
+    "side":"E",
+    "area":"Capitol Hill",
+    "capacity":4,
+    "records":5040,
+    "average_occupancy":1.7785714286,
+    "maximum_occupancy":8
+  },
+  {
+    "sourceelementkey":24265,
+    "blockface":"1ST AVE W BETWEEN W JOHN ST AND W THOMAS ST",
+    "side":"W",
+    "area":"Uptown",
+    "capacity":10,
+    "records":5040,
+    "average_occupancy":4.378968254,
+    "maximum_occupancy":16
+  },
+  {
+    "sourceelementkey":24266,
+    "blockface":"1ST AVE W BETWEEN W JOHN ST AND W THOMAS ST",
+    "side":"E",
+    "area":"Uptown",
+    "capacity":10,
+    "records":5040,
+    "average_occupancy":3.808531746,
+    "maximum_occupancy":12
+  },
+  {
+    "sourceelementkey":24405,
+    "blockface":"11TH AVE BETWEEN E PIKE ST AND E PINE ST",
+    "side":"W",
+    "area":"Pike-Pine",
+    "capacity":12,
+    "records":5040,
+    "average_occupancy":5.9946428571,
+    "maximum_occupancy":14
+  },
+  {
+    "sourceelementkey":24406,
+    "blockface":"11TH AVE BETWEEN E PIKE ST AND E PINE ST",
+    "side":"E",
+    "area":"Pike-Pine",
+    "capacity":8,
+    "records":5040,
+    "average_occupancy":5.3722222222,
+    "maximum_occupancy":12
+  },
+  {
+    "sourceelementkey":24409,
+    "blockface":"11TH AVE BETWEEN E PINE ST AND E OLIVE ST",
+    "side":"W",
+    "area":"Capitol Hill",
+    "capacity":22,
+    "records":5040,
+    "average_occupancy":11.5089285714,
+    "maximum_occupancy":26
+  },
+  {
+    "sourceelementkey":24410,
+    "blockface":"11TH AVE BETWEEN E PINE ST AND E OLIVE ST",
+    "side":"E",
+    "area":"Capitol Hill",
+    "capacity":5,
+    "records":5040,
+    "average_occupancy":3.4081349206,
+    "maximum_occupancy":11
+  }
+]
